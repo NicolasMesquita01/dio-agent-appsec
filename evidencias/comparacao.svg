@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="272" viewBox="0 0 1000 272" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Resultados corretos nos cinco casos de login</title>
+  <desc id="descricao">A versão inicial produziu 3 resultados corretos em 5. Com parâmetros, foram 5 em 5. Os dois erros com apóstrofo foram corrigidos.</desc>
+  <rect width="1000" height="272" rx="18" fill="#0C1C2C"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#f7fbff">
+    <text x="38" y="42" font-size="16" font-weight="700" letter-spacing="2" fill="#71E5CA">APPSEC  /  LOGIN</text>
+    <text x="960" y="42" text-anchor="end" fill="#ABC3D7" font-size="17">Python  ·  SQLite em memória</text>
+    <text x="38" y="87" font-size="32" font-weight="700">Resultados corretos em cinco casos de teste</text>
+    <path d="M38 111 H962" stroke="#345066" stroke-width="1"/>
+    <text x="38" y="163" font-weight="600" font-size="21">SQL por concatenação</text>
+    <rect x="330" y="143" width="95" height="26" rx="5" fill="#9BBDE9"/>
+    <rect x="435" y="143" width="95" height="26" rx="5" fill="#9BBDE9"/>
+    <rect x="540" y="143" width="95" height="26" rx="5" fill="#9BBDE9"/>
+    <rect x="645" y="143" width="95" height="26" rx="5" fill="#2C435A"/>
+    <rect x="750" y="143" width="95" height="26" rx="5" fill="#2C435A"/>
+    <text x="958" y="165" font-size="27" font-weight="700" fill="#9BBDE9" text-anchor="end">3 / 5</text>
+    <text x="38" y="229" font-weight="600" font-size="21">SQL parametrizado</text>
+    <rect x="330" y="209" width="95" height="26" rx="5" fill="#63DFB9"/>
+    <rect x="435" y="209" width="95" height="26" rx="5" fill="#63DFB9"/>
+    <rect x="540" y="209" width="95" height="26" rx="5" fill="#63DFB9"/>
+    <rect x="645" y="209" width="95" height="26" rx="5" fill="#63DFB9"/>
+    <rect x="750" y="209" width="95" height="26" rx="5" fill="#63DFB9"/>
+    <text x="958" y="231" font-size="27" font-weight="700" fill="#63DFB9" text-anchor="end">5 / 5</text>
+  </g>
+</svg>

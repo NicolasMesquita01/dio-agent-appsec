@@ -1,0 +1,37 @@
+Laboratório de login | Python 3.12.16 | SQLite 3.55.0
+Banco em memória, duas contas sintéticas e consultas locais.
+
+$ python app.py
+Lia - acesso permitido
+D'Ávila - acesso permitido
+Senha incorreta - acesso negado
+
+$ python -m lab.comparar
+Caso                         Antes        Depois       Esperado
+Conta válida                 Permitir     Permitir     Permitir
+Senha incorreta              Negar        Negar        Negar
+Conta ausente                Negar        Negar        Negar
+D'Ávila, senha correta       Erro SQL     Permitir     Permitir
+D'Ávila, senha incorreta     Erro SQL     Negar        Negar
+Conformes antes: 3/5 | Conformes depois: 5/5
+
+$ python -m unittest discover -v
+test_banco_em_memoria_e_somente_leitura (tests.test_login.TestLogin.test_banco_em_memoria_e_somente_leitura) ... ok
+test_campos_vazios (tests.test_login.TestLogin.test_campos_vazios) ... ok
+test_consulta_fixa_e_parametro_separado (tests.test_login.TestLogin.test_consulta_fixa_e_parametro_separado) ... ok
+test_conta_ausente (tests.test_login.TestLogin.test_conta_ausente) ... ok
+test_controle_antes_e_depois (tests.test_login.TestLogin.test_controle_antes_e_depois) ... ok
+test_nome_com_apostrofo_e_acento (tests.test_login.TestLogin.test_nome_com_apostrofo_e_acento) ... ok
+test_senha_de_outra_conta (tests.test_login.TestLogin.test_senha_de_outra_conta) ... ok
+test_senha_incorreta (tests.test_login.TestLogin.test_senha_incorreta) ... ok
+test_versao_anterior_reproduz_erro_com_apostrofo (tests.test_login.TestLogin.test_versao_anterior_reproduz_erro_com_apostrofo) ... ok
+test_cabecalho_da_skill (tests.test_projeto.TestProjeto.test_cabecalho_da_skill) ... ok
+test_formato_comum_dos_dois_casos (tests.test_projeto.TestProjeto.test_formato_comum_dos_dois_casos) ... ok
+test_integracao_com_persona_e_conhecimento (tests.test_projeto.TestProjeto.test_integracao_com_persona_e_conhecimento) ... ok
+test_links_locais_da_documentacao (tests.test_projeto.TestProjeto.test_links_locais_da_documentacao) ... ok
+test_registro_de_todas_as_skills (tests.test_projeto.TestProjeto.test_registro_de_todas_as_skills) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 2.028s
+
+OK
